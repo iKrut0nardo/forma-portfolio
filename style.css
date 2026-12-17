@@ -32,3 +32,11 @@
 .additional-projects>a b{font-size:12px}.additional-projects>a small{font-size:9px;color:var(--muted)}.additional-projects>a span{grid-column:2;grid-row:1/3;color:var(--lime);align-self:center}
 .additional-projects>a:hover{border-color:#d4ff6277}
 @media(max-width:620px){.additional-projects{grid-template-columns:1fr}.phone-mock{width:48%}.project-description{max-width:100%}}
+
+/* Pamytniki portfolio card */
+.project-pamytniki{display:block;text-decoration:none;color:#eee9df;position:relative;overflow:hidden;padding:30px;background:radial-gradient(ellipse at 78% 18%,rgba(177,151,111,.22),transparent 35%),linear-gradient(135deg,#343331 0%,#171716 55%,#080808 100%);}
+.project-pamytniki:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(165deg,transparent 0 17px,rgba(255,255,255,.035) 18px,transparent 20px 39px);opacity:.65;pointer-events:none}
+.pamytniki-mark{position:relative;margin-top:52px;font:500 clamp(25px,4vw,42px) var(--mono);letter-spacing:.08em;color:#eee9df}
+.pamytniki-mark span{color:#b89a6a}
+.pamytniki-caption{position:relative;margin-top:10px;font:9px var(--mono);letter-spacing:.2em;color:#b9aa91}
+.project-pamytniki .project-kicker,.project-pamytniki .project-cta{position:relative}
